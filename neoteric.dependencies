@@ -94,5 +94,11 @@
     "repository": "android_vendor_motorola_sm6450-common",
     "target_path": "vendor/motorola/sm6450-common",
     "revision": "cnb"
+  },
+  {
+    "remote": "lineage",
+    "repository": "android_vendor_qcom_opensource_audio-hal_st-hal-ar",
+    "target_path": "vendor/qcom/opensource/audio-hal/st-hal",
+    "revision": "lineage-24.0"
   }
 ]
