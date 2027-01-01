@@ -79,6 +79,18 @@
   },
   {
     "remote": "neoteric",
+    "repository": "android_kernel_motorola_sm6450-qcom",
+    "target_path": "kernel/motorola/sm6450-qcom",
+    "revision": "cnb"
+  },
+  {
+    "remote": "neoteric",
+    "repository": "android_kernel_motorola_sm6450-qcom-devicetree",
+    "target_path": "kernel/motorola/sm6450-qcom-devicetree",
+    "revision": "cnb"
+  },
+  {
+    "remote": "neoteric",
     "repository": "android_vendor_motorola_mumba",
     "target_path": "vendor/motorola/mumba",
     "revision": "cnb"
