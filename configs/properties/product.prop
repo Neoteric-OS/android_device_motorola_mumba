@@ -8,5 +8,8 @@ ro.mot.build.customerid=global
 # Radio
 ro.vendor.radio.imei.sv=5
 
+# Camera
+persist.vendor.camera.privapp.list=com.motorola.camera5,com.android.DeviceAsWebcam
+
 # SKU specific properties
 import /product/etc/hardware.sku.${ro.boot.hardware.sku}.prop
